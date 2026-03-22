@@ -1,0 +1,39 @@
+.title {
+  color: yellow;
+}
+body {
+  background-color: #1a1a41;
+}
+.parol {
+  color: yellow;
+  background-color: #626278;
+  border-radius: 10px;
+}
+.efil {
+  width: 95px;
+  height: 100px;
+  border: 2px solid yellow;
+  border-radius: 10px;
+}
+.shaxsiy {
+  color: white;
+}
+.kantiner {
+  border: 2px solid yellow;
+  background-color: #373757;
+  border-radius: 10px;
+  padding: 20px 0px;
+}
+
+.musirka {
+  width: 95px;
+  height: 100px;
+  border: 2px solid yellow;
+  border-radius: 10px;
+}
+.turburchak {
+  border: 2px solid yellow;
+  background-color: #373757;
+  border-radius: 10px;
+  padding: 20px 0px;
+}
